@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**vishnuvardhan939/vishnuvardhan939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vishnu Vardhan Thumpera 👋
 
-Here are some ideas to get you started:
+### Data Analyst | Business Intelligence | Power BI Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science and Engineering graduate passionate about Data Analytics, Business Intelligence, and transforming raw data into meaningful insights.
+
+I have hands-on internship experience in data analysis, data cleaning, reporting, and dashboard development.
+
+### 💻 Technical Skills
+
+- **Programming:** Python (Pandas, NumPy)
+- **Query Language:** SQL
+- **Data Visualization:** Power BI, Tableau, Matplotlib
+- **Spreadsheet:** Advanced Excel, PivotTables, PivotCharts
+- **Power BI:** DAX, Power Query, Data Modeling
+- **Data Analytics:** Data Cleaning, ETL, EDA, Data Validation, KPI Tracking
+
+### 📊 Areas of Interest
+
+- Data Analytics and Business Intelligence
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Transformation
+- Interactive Dashboard Development
+- Business Reporting and Data Visualization
+
+### 🎯 Career Interests
+
+- Junior Data Analyst
+- Data Analyst
+- Power BI Developer
+- Business Intelligence Analyst
+- MIS Analyst
+
+### 🤝 Let's Connect
+
+- **LinkedIn:** Add your LinkedIn profile URL
+- **GitHub:** Add your GitHub profile URL
+- **Email:** thumperavishnu@gmail.com
+
+I'm always interested in connecting with data professionals, learning new technologies, and exploring opportunities in Data Analytics.
