@@ -34,8 +34,8 @@ I have hands-on internship experience in data analysis, data cleaning, reporting
 
 ### 🤝 Let's Connect
 
-- **LinkedIn:** Add your LinkedIn profile URL
-- **GitHub:** Add your GitHub profile URL
+- **LinkedIn:**(https://www.linkedin.com/in/vishnu-vardhan-426241433/)
+- **GitHub:** (https://github.com/vishnuvardhan939)
 - **Email:** thumperavishnu@gmail.com
 
 I'm always interested in connecting with data professionals, learning new technologies, and exploring opportunities in Data Analytics.
