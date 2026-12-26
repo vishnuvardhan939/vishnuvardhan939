@@ -1,8 +1,56 @@
-# Hi, I'm Vishnu Vardhan Thumpera 👋
+<!-- HEADER BANNER -->
+<div align="center">
 
-### 📊 Data Analyst | Business Intelligence | Power BI Developer
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0B2650,100:006491&height=200&section=header&text=Vishnu%20Vardhan%20Thumpera&fontSize=38&fontColor=ffffff&desc=Data%20Analyst%20%7C%20Business%20Intelligence%20%7C%20Power%20BI%20Developer&descSize=17&descAlignY=68)
 
-I'm a Computer Science and Engineering graduate who turns raw data into clear insights and dashboards that help people make decisions. I have hands-on internship experience in data cleaning, reporting and dashboard development, and I'm looking for a **Junior Data Analyst / Power BI Developer** role.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-426241433/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thumperavishnu@gmail.com)
+![Location](https://img.shields.io/badge/Bengaluru-India-0B2650?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Status](https://img.shields.io/badge/Open_to_Work-35C99A?style=for-the-badge)
+
+![Profile Views](https://komarev.com/ghpvc/?username=vishnuvardhan939&label=Profile%20Views&color=006491&style=flat-square)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a **Computer Science and Engineering graduate** who turns raw data into clear insights and dashboards that help people make decisions. I have hands-on internship experience in **data cleaning, reporting and dashboard development**, and I've built **5 end-to-end analytics projects** with Python, SQL, Power BI and Excel.
+
+I'm currently looking for a **Junior Data Analyst / Power BI Developer** role where I can turn data into business value.
+
+---
+
+## ⚡ At a Glance
+
+| | |
+|---|---|
+| 💼 **Experience** | Data Analyst Intern at Besant Technologies (May 2026 – Dec 2026) |
+| 🎓 **Education** | B.E. in Computer Science & Engineering, CGPA 8.14 |
+| 📍 **Location** | Bengaluru, Karnataka, India |
+| 🗣️ **Languages** | English, Telugu, Kannada |
+| 🎯 **Looking for** | Junior Data Analyst, Data Analyst, Power BI Developer, BI Analyst, MIS Analyst |
+
+---
+
+## 💼 Experience
+
+### Data Analyst Intern — Besant Technologies
+*May 2026 – Dec 2026*
+
+- Cleaned, validated and transformed data using **Python (Pandas, NumPy)** and **SQL** for accurate reporting
+- Built **Power BI dashboards** using **DAX, Power Query and data modeling**, with KPI tracking
+- Automated recurring reports and performed **EDA** to surface trends and business insights
+- Gathered requirements and presented findings to stakeholders through visual reports
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering in Computer Science & Engineering**
+R L Jalappa Institute of Technology (RLJIT), Doddaballapura | *Aug 2022 – Aug 2026* | **CGPA: 8.14**
+Relevant coursework: Database Management Systems, Data Structures, Python Programming, Statistics
 
 ---
 
@@ -12,16 +60,20 @@ I'm a Computer Science and Engineering graduate who turns raw data into clear in
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 **Data Analysis**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge)
 
 **BI & Visualization**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
@@ -32,15 +84,38 @@ I'm a Computer Science and Engineering graduate who turns raw data into clear in
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+**Core Competencies:** Data Cleaning • Data Wrangling • ETL • Data Modeling • EDA • KPI Tracking • Dashboard Development • Data Storytelling • Stakeholder Communication
+
 ---
 
-## 🚀 Featured Projects
+## ⭐ Featured Project: Domino's Pizza Sales Analytics
+
+[![Domino's Sales Overview Dashboard](https://raw.githubusercontent.com/vishnuvardhan939/dominos-pizza-sales-analytics/main/docs/01_sales_overview.png)](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics)
+
+An end-to-end analytics project on one year of pizza sales: Python for cleaning and EDA, and a **3-page interactive Power BI dashboard** built with DAX.
+
+| | |
+|---|---|
+| 📦 **Data** | 48,620 order lines, 21,350 orders, 32 pizza varieties (2015) |
+| 💰 **Business size** | $817.9K revenue, $38.31 average order value |
+| 🧮 **Model** | Calendar + Order Summary tables, **74 DAX measures** |
+| 📊 **Dashboard** | Sales Overview • Product Analysis • Ordering Behaviour |
+| 🔎 **Findings** | Peak demand at 12–1 PM and 5–7 PM, Friday is the best day, Large pizzas bring 45.9% of revenue |
+
+**Tools:** Python • Pandas • Power BI • DAX • Power Query
+
+[📂 View Repository](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) • [📄 Read the Project Report](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics/blob/main/docs/Dominos_Pizza_Sales_Analytics_Project_Report.pdf)
+
+---
+
+## 🚀 All Projects
 
 | Project | What I did | Tools |
 |---|---|---|
-| [🚨 Crime Analysis in Los Angeles](https://github.com/vishnuvardhan939/Crime-Analysis-In-Los-Angeles) | Cleaned ~980K crime records, analyzed crime by area, weekday and time, and built an interactive dashboard | Python, Pandas, Power BI, DAX |
-| [👟 Adidas Sales Analysis Dashboard](https://github.com/vishnuvardhan939/Adidas-Sales-Analysis-Dashboard) | Analyzed Adidas sales data and built a dashboard to track sales performance by product, region and retailer | Excel, PivotTables |
-| [🎬 Netflix Catalog Analysis](https://github.com/vishnuvardhan939/Netflix-Catalog-Analysis) | Explored Netflix's catalog to find patterns in content type, genres, countries and release years | Python, Pandas , Power BI, DAX |
+| [🍕 Domino's Pizza Sales Analytics](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) | Cleaned 48K+ order lines, ran EDA and built a 3-page Power BI dashboard (sales, products, ordering behaviour) with 74 DAX measures and month-over-month KPIs | Python, Pandas, Power BI, DAX |
+| [🚨 Crime Analysis in Los Angeles](https://github.com/vishnuvardhan939/Crime-Analysis-In-Los-Angeles) | Cleaned 980K+ LAPD crime records (2020–2024), analyzed crime by area, weekday and time, and built an interactive dashboard | Python, Pandas, Power BI, DAX |
+| [👟 Adidas Sales Analysis Dashboard](https://github.com/vishnuvardhan939/Adidas-Sales-Analysis-Dashboard) | Analyzed $899.9M in sales and $332.1M profit, and built a dashboard to track performance by product, region and retailer | Excel, PivotTables |
+| [🎬 Netflix Catalog Analysis](https://github.com/vishnuvardhan939/Netflix-Catalog-Analysis) | Built an ETL pipeline for 8,807 titles to explore content type, genres, countries and release years | Python, Pandas, Power BI, DAX |
 | [🏍️ Motorcycle Parts Sales Analysis](https://github.com/vishnuvardhan939/Motorcycle_Parts_Sales_Analysis) | Analyzed motorcycle parts sales to find top products, revenue trends and sales performance | Python, Pandas, Power BI, DAX |
 
 ---
@@ -60,7 +135,7 @@ I'm a Computer Science and Engineering graduate who turns raw data into clear in
 - Currently practicing window functions and CTEs.
 
 **Power BI & dashboards**
-- Data modeling, DAX measures, KPI cards and slicers.
+- Data modeling, DAX measures (CALCULATE, DATEADD, ALLSELECTED, TOPN), KPI cards with growth indicators and slicers.
 - A good dashboard answers a question in seconds. Less clutter means more insight.
 
 **Excel**
@@ -68,6 +143,26 @@ I'm a Computer Science and Engineering graduate who turns raw data into clear in
 
 **Communicating insights**
 - Turning findings into clear recommendations that non-technical people can act on.
+
+---
+
+## 📜 Certifications
+
+- 🏅 **Python for Beginners** — Simplilearn
+- 🏅 **Data Analytics Internship** — Nexus Core Innovations
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+![Followers](https://img.shields.io/github/followers/vishnuvardhan939?style=for-the-badge&logo=github&color=0B2650)
+![Stars](https://img.shields.io/github/stars/vishnuvardhan939/dominos-pizza-sales-analytics?style=for-the-badge&logo=github&color=006491)
+![Last Commit](https://img.shields.io/github/last-commit/vishnuvardhan939/dominos-pizza-sales-analytics?style=for-the-badge&logo=git&color=E31837)
+![Top Language](https://img.shields.io/github/languages/top/vishnuvardhan939/dominos-pizza-sales-analytics?style=for-the-badge&logo=python&color=3776AB)
+
+</div>
 
 ---
 
@@ -92,3 +187,9 @@ I'm a Computer Science and Engineering graduate who turns raw data into clear in
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thumperavishnu@gmail.com)
 
 I'm always happy to connect with data professionals, learn new tools and talk about opportunities in data analytics.
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:006491,100:0B2650&height=100&section=footer)
+
+</div>
