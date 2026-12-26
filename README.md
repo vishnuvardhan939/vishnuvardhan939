@@ -104,7 +104,7 @@ An end-to-end analytics project on one year of pizza sales: Python for cleaning 
 
 **Tools:** Python • Pandas • Power BI • DAX • Power Query
 
-[📂 View Repository](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) • [📄 Read the Project Report](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics/blob/main/docs/Dominos_Pizza_Sales_Analytics_Project_Report.pdf)
+[📂 View Repository](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) • [📄 Read the Project Report](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics/blob/main/docs/04_Dominos_Pizza_Sales_Analytics_Project_Report.pdf)
 
 ---
 
