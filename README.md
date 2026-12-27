@@ -3,6 +3,8 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0B2650,100:006491&height=200&section=header&text=Vishnu%20Vardhan%20Thumpera&fontSize=38&fontColor=ffffff&desc=Data%20Analyst%20%7C%20Business%20Intelligence%20%7C%20Power%20BI%20Developer&descSize=17&descAlignY=68)
 
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-E31837?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deft-pegasus-336a23.netlify.app/)
+[![Resume](https://img.shields.io/badge/📄_Resume-0B2650?style=for-the-badge)](https://deft-pegasus-336a23.netlify.app/#resume)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-426241433/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thumperavishnu@gmail.com)
 ![Location](https://img.shields.io/badge/Bengaluru-India-0B2650?style=for-the-badge&logo=googlemaps&logoColor=white)
@@ -20,6 +22,13 @@ I'm a **Computer Science and Engineering graduate** who turns raw data into clea
 
 I'm currently looking for a **Junior Data Analyst / Power BI Developer** role where I can turn data into business value.
 
+<div align="center">
+
+### 🌐 [View my full portfolio →](https://deft-pegasus-336a23.netlify.app/)
+*Project case studies, dashboards, and a downloadable resume*
+
+</div>
+
 ---
 
 ## ⚡ At a Glance
@@ -30,6 +39,7 @@ I'm currently looking for a **Junior Data Analyst / Power BI Developer** role wh
 | 🎓 **Education** | B.E. in Computer Science & Engineering, CGPA 8.14 |
 | 📍 **Location** | Bengaluru, Karnataka, India |
 | 🗣️ **Languages** | English, Telugu, Kannada |
+| 🌐 **Portfolio** | [deft-pegasus-336a23.netlify.app](https://deft-pegasus-336a23.netlify.app/) |
 | 🎯 **Looking for** | Junior Data Analyst, Data Analyst, Power BI Developer, BI Analyst, MIS Analyst |
 
 ---
@@ -104,7 +114,7 @@ An end-to-end analytics project on one year of pizza sales: Python for cleaning 
 
 **Tools:** Python • Pandas • Power BI • DAX • Power Query
 
-[📂 View Repository](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) • [📄 Read the Project Report](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics/blob/main/docs/04_Dominos_Pizza_Sales_Analytics_Project_Report.pdf)
+[📂 View Repository](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) • [📄 Read the Project Report](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics/blob/main/docs/04_Dominos_Pizza_Sales_Analytics_Project_Report.pdf) • [🌐 See it on my portfolio](https://deft-pegasus-336a23.netlify.app/#projects)
 
 ---
 
@@ -113,10 +123,37 @@ An end-to-end analytics project on one year of pizza sales: Python for cleaning 
 | Project | What I did | Tools |
 |---|---|---|
 | [🍕 Domino's Pizza Sales Analytics](https://github.com/vishnuvardhan939/dominos-pizza-sales-analytics) | Cleaned 48K+ order lines, ran EDA and built a 3-page Power BI dashboard (sales, products, ordering behaviour) with 74 DAX measures and month-over-month KPIs | Python, Pandas, Power BI, DAX |
-| [🚨 Crime Analysis in Los Angeles](https://github.com/vishnuvardhan939/Crime-Analysis-In-Los-Angeles) | Cleaned 980K+ LAPD crime records (2020–2024), analyzed crime by area, weekday and time, and built an interactive dashboard | Python, Pandas, Power BI, DAX |
-| [👟 Adidas Sales Analysis Dashboard](https://github.com/vishnuvardhan939/Adidas-Sales-Analysis-Dashboard) | Analyzed $899.9M in sales and $332.1M profit, and built a dashboard to track performance by product, region and retailer | Excel, PivotTables |
-| [🎬 Netflix Catalog Analysis](https://github.com/vishnuvardhan939/Netflix-Catalog-Analysis) | Built an ETL pipeline for 8,807 titles to explore content type, genres, countries and release years | Python, Pandas, Power BI, DAX |
-| [🏍️ Motorcycle Parts Sales Analysis](https://github.com/vishnuvardhan939/Motorcycle_Parts_Sales_Analysis) | Analyzed motorcycle parts sales to find top products, revenue trends and sales performance | Python, Pandas, Power BI, DAX |
+| [🚨 Crime Analysis in Los Angeles](https://github.com/vishnuvardhan939/Crime-Analysis-In-Los-Angeles) | Cleaned ~1M LAPD crime records (2020–2024), created severity and time features, and built an interactive dashboard with KPI cards and slicers | Python, Pandas, Power BI, Power Query, DAX |
+| [👟 Adidas Sales Analysis Dashboard](https://github.com/vishnuvardhan939/Adidas-Sales-Analysis-Dashboard) | Analyzed $899.9M in sales and $332.1M profit, and built an Excel dashboard tracking performance by retailer, region and channel | Excel, PivotTables, PivotCharts |
+| [🎬 Netflix Catalog Analysis](https://github.com/vishnuvardhan939/Netflix-Catalog-Analysis) | Cleaned 8,807 titles with a Python pipeline and explored content type, genres, countries, ratings and release years in Power BI | Python, Pandas, Power BI, DAX |
+| [🏍️ Motorcycle Parts Sales Analysis](https://github.com/vishnuvardhan939/Motorcycle_Parts_Sales_Analysis) | Built a Python pipeline (generate, clean, EDA) on a synthetic 10K-transaction dataset and a Power BI dashboard by category, warehouse and city | Python, Pandas, Matplotlib, Seaborn, Power BI |
+
+---
+
+## 🖼️ Dashboard Gallery
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/vishnuvardhan939/Crime-Analysis-In-Los-Angeles"><img src="https://raw.githubusercontent.com/vishnuvardhan939/Crime-Analysis-In-Los-Angeles/main/images/dashboard-preview.png" alt="Crime Analysis in Los Angeles dashboard"></a><br>
+      <b>🚨 Crime Analysis in Los Angeles</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/vishnuvardhan939/Netflix-Catalog-Analysis"><img src="https://raw.githubusercontent.com/vishnuvardhan939/Netflix-Catalog-Analysis/main/images/dashboard_screenshot.png" alt="Netflix Catalog Analysis dashboard"></a><br>
+      <b>🎬 Netflix Catalog Analysis</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/vishnuvardhan939/Adidas-Sales-Analysis-Dashboard"><img src="https://raw.githubusercontent.com/vishnuvardhan939/Adidas-Sales-Analysis-Dashboard/bb6368c2b1337206aac984a463860c1f25c9d612/images/dashboard-preview.png" alt="Adidas Sales Analysis dashboard"></a><br>
+      <b>👟 Adidas Sales Analysis</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/vishnuvardhan939/Motorcycle_Parts_Sales_Analysis"><img src="https://raw.githubusercontent.com/vishnuvardhan939/Motorcycle_Parts_Sales_Analysis/main/images/Screenshot%202026-08-25%20220116.png" alt="Motorcycle Parts Sales Analysis dashboard"></a><br>
+      <b>🏍️ Motorcycle Parts Sales Analysis</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -183,6 +220,7 @@ An end-to-end analytics project on one year of pizza sales: Python for cleaning 
 
 ## 🤝 Let's Connect
 
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-E31837?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deft-pegasus-336a23.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-426241433/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thumperavishnu@gmail.com)
 
